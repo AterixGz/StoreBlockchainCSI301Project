@@ -1,8 +1,8 @@
 import { BrowserProvider, Contract, formatEther, parseEther } from "ethers";
 
 // Toggle to false once MarketplaceEscrow is deployed and CONTRACT_ADDRESS is updated
-export const USE_MOCK = true;
-export const CONTRACT_ADDRESS = "0x0000000000000000000000000000000000000000";
+export const USE_MOCK = false;
+export const CONTRACT_ADDRESS = "0x3aD8307AC44cfEc75669aD969d3a869050A2bC68";
 export const SEPOLIA_CHAIN_ID = "0xaa36a7"; // 11155111
 
 export const CONTRACT_ABI = [
